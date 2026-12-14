@@ -21,8 +21,9 @@ I am an Artificial Intelligence & Computer Science undergraduate at the Universi
 **[A³ Education](https://acubededu.com)** · *Chief Technology Officer*<br>
 An online platform for Cambridge IGCSE exam preparation, built around one idea: *Educating Efficiently*.
 
-- **Past Paper Finder:** free access to past papers for Physics, Chemistry, Biology and Mathematics
-- **Bubblesheet:** a tool for marking multiple-choice practice
+- **Past Paper Finder:** a one-of-a-kind design to locate & open past papers with almost zero hassle
+- **Bubblesheet:** a tool for marking MCQ papers in seconds
+- **Topicals:** a subscription based tool for students to access a notebook style topic-wise questions for IGCSE, first in the industry to create a digital upp-to-date pipeline for Cambridge IGCSE questions
 
 <img src="assets/divider.svg" alt="" width="100%">
 
@@ -42,4 +43,4 @@ An online platform for Cambridge IGCSE exam preparation, built around one idea: 
 - Gaining industry experience through internships
 - Growing as an engineer in AI and computer science
 
-<sub>Away from the keyboard: badminton and speedcubing.</sub>
+<sub>Away from the keyboard: badminton, speedcubing, gaming</sub>
